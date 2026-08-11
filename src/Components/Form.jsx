@@ -65,9 +65,7 @@ export default function Form() {
           await new Promise((resolve) => setTimeout(resolve, 3000));
           console.log(data);
           emailjs
-            .sendForm("service_rkfyiom", "template_91mqj8e", data, {
-              publicKey: "vNiwKziG_7c3jIgn6",
-            })
+            .sendForm("service_rkfyiom", "template_91mqj8e", data)
             .then(() => {
               setSuccess(true);
               console.log("Email sent successfully!");
